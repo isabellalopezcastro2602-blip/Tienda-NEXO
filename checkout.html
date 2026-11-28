@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NEXO COLOMBIA · Checkout</title>
+<meta name="description" content="NEXO COLOMBIA: herramientas para el crecimiento internacional. Tienda ficticia para un laboratorio académico de GA4.">
+<link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+<header id="cab"></header>
+<main class="contenedor">
+<h1>Checkout</h1>
+<div class="pasos"><span class="paso act" id="paso-1">1 · Envío / Entrega</span><span class="paso" id="paso-2">2 · Pago simulado</span></div>
+<div class="dos-col">
+<div class="panel">
+<section id="sec-envio">
+<label class="campo">Nombre, razón social o contacto (ficticio)
+<small>Escribe un nombre inventado. No ingreses correo, teléfono ni documentos reales.</small>
+<input type="text" id="nombre" maxlength="60" autocomplete="off" placeholder="Ej.: Empresa Demo Andina"></label>
+<label class="campo">País de destino
+<select id="pais"></select></label>
+<fieldset class="opciones" style="border:0;padding:0;margin:0 0 18px"><legend style="font-weight:600;margin-bottom:6px">Servicio de envío</legend>
+<label class="opcion"><input type="radio" name="servicio" value="Estándar" checked> Estándar <span class="p" id="p-est"></span></label>
+<label class="opcion"><input type="radio" name="servicio" value="Express"> Express <span class="p" id="p-exp"></span></label></fieldset>
+<div class="error" id="err-envio" role="alert"></div>
+<button type="button" class="btn" id="btn-continuar">Continuar al pago</button>
+</section>
+<section id="sec-pago" hidden>
+<fieldset class="opciones" style="border:0;padding:0;margin:0 0 18px"><legend style="font-weight:600;margin-bottom:6px">Método de pago (simulado)</legend>
+<label class="opcion"><input type="radio" name="pago" value="Tarjeta de crédito" checked> Tarjeta de crédito</label>
+<label class="opcion"><input type="radio" name="pago" value="PSE"> PSE</label>
+<label class="opcion"><input type="radio" name="pago" value="Nequi"> Nequi</label>
+<label class="opcion"><input type="radio" name="pago" value="PayPal"> PayPal</label></fieldset>
+<p class="sub" style="margin-bottom:14px">No se piden ni se guardan datos de tarjeta ni de cuentas. El pago es solo una simulación.</p>
+<div class="acciones"><button type="button" class="btn btn-sec" id="btn-volver">Volver a envío</button>
+<button type="button" class="btn" id="btn-pagar">Pagar (simulado)</button></div>
+</section>
+</div>
+<aside class="panel" id="resumen"></aside>
+</div>
+</main>
+<footer id="pie"></footer>
+<script src="js/config.js"></script>
+<script src="js/productos.js"></script>
+<script src="js/carrito.js"></script>
+<script src="js/analytics.js"></script>
+<script src="js/monitor.js"></script>
+<script src="js/comun.js"></script>
+<script src="js/checkout.js"></script>
+</body>
+</html>
